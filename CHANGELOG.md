@@ -1,3 +1,5 @@
+#### 1.5.1
+* TOC bump
 #### 1.5.0
 ### New: Ability Settings
 Added Ability Settings under Mythic Plus Utility settings (`/mpu spells` or `/mpu abilities`):
